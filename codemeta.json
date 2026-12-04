@@ -1,0 +1,58 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "HPC Peptide Structure, Docking and Molecular Dynamics Workflows",
+  "description": "Peptide structure prediction, docking and molecular dynamics workflows deployed on the ORCA high-performance computing cluster. Provides a docking pipeline that predicts peptide structures and docks them to a receptor, and a molecular dynamics pipeline that runs simulations on the docked complexes.",
+  "codeRepository": "https://github.com/Kuhfeldrf/hpc.cqls",
+  "issueTracker": "https://github.com/Kuhfeldrf/hpc.cqls/issues",
+  "license": "https://spdx.org/licenses/MIT",
+  "version": "1.0.0",
+  "softwareVersion": "1.0.0",
+  "dateModified": "2026-12-04",
+  "developmentStatus": "active",
+  "applicationCategory": "Bioinformatics",
+  "programmingLanguage": [
+    {
+      "@type": "ComputerLanguage",
+      "name": "Shell"
+    },
+    {
+      "@type": "ComputerLanguage",
+      "name": "Python"
+    }
+  ],
+  "keywords": [
+    "bioactive peptides",
+    "peptidomics",
+    "molecular dynamics",
+    "molecular docking",
+    "high-performance computing"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Russell F.",
+      "familyName": "Kuhfeld",
+      "@id": "https://orcid.org/0000-0002-4065-9729",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Oregon State University"
+      }
+    }
+  ],
+  "maintainer": {
+    "@type": "Person",
+    "givenName": "Russell F.",
+    "familyName": "Kuhfeld",
+    "@id": "https://orcid.org/0000-0002-4065-9729",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Oregon State University"
+    }
+  },
+  "identifier": "https://doi.org/10.5281/zenodo.20619277",
+  "referencePublication": {
+    "@type": "SoftwareSourceCode",
+    "identifier": "https://doi.org/10.5281/zenodo.20619277"
+  }
+}
